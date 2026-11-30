@@ -72,7 +72,7 @@ resource "ibm_cd_tekton_pipeline_trigger" "ci_pipeline_timed_trigger" {
   event_listener = ((var.app_repo_provider_webhook_syntax == "github") ?
   "ci-listener" : "ci-listener-gitlab")
   cron                = var.trigger_timed_cron_schedule
-  timezone            = "UTC"
+  timezone            = var.trigger_timed_timezone
   enabled             = var.trigger_timed_enable
   max_concurrent_runs = var.ci_pipeline_max_concurrent_runs
 }

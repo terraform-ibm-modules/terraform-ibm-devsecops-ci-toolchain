@@ -1361,6 +1361,11 @@ variable "trigger_timed_cron_schedule" {
   description = "Only needed for timer triggers. Cron expression that indicates when this trigger will activate. Maximum frequency is every 5 minutes. The string is based on UNIX crontab syntax: minute, hour, day of month, month, day of week. Example: 0 *_/2 * * * - every 2 hours."
   default     = "0 4 * * *"
 }
+variable "trigger_timed_timezone" {
+  type        = string
+  description = "Specify the timezone used for this timer trigger, which will ensure the CRON activates this trigger relative to the specified timezone."
+  default     = "UTC"
+}
 
 variable "trigger_manual_name" {
   type        = string

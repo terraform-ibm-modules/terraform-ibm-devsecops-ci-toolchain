@@ -1436,6 +1436,13 @@
                             "required": false
                         },
                         {
+                            "key": "trigger_timed_timezone",
+                            "type": "string",
+                            "default_value": "UTC",
+                            "description": "Specify the timezone used for this timer trigger, which will ensure the CRON activates this trigger relative to the specified timezone.",
+                            "required": false
+                        },
+                        {
                             "key": "trigger_timed_enable",
                             "type": "boolean",
                             "default_value": false,
@@ -3300,6 +3307,13 @@
                             "type": "boolean",
                             "default_value": true,
                             "description": "Set to `true` to enable the PR pipeline Git trigger.",
+                            "required": false
+                        },
+                        {
+                            "key": "trigger_timed_timezone",
+                            "type": "string",
+                            "default_value": "UTC",
+                            "description": "Specify the timezone used for this timer trigger, which will ensure the CRON activates this trigger relative to the specified timezone.",
                             "required": false
                         },
                         {

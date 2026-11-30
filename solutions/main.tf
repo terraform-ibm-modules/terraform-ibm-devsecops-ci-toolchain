@@ -246,6 +246,7 @@ module "devsecops_ci_toolchain" {
   trigger_pr_git_name                                                    = var.trigger_pr_git_name
   trigger_timed_cron_schedule                                            = var.trigger_timed_cron_schedule
   trigger_timed_enable                                                   = var.trigger_timed_enable
+  trigger_timed_timezone                                                 = var.trigger_timed_timezone
   trigger_timed_name                                                     = var.trigger_timed_name
   use_legacy_ref                                                         = var.use_legacy_ref
   worker_id                                                              = var.worker_id
